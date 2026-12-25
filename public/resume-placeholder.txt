@@ -1,0 +1,13 @@
+Alex Morgan — Placeholder Resume
+==================================
+Role: Creative Developer & Aspiring Software Developer / Data Analyst
+Location: India
+Experience: Student / Early Career
+Tagline: Turning Curiosity Into Meaningful Digital Experiences.
+
+Skills:
+- Programming: Python, C++, Java, React
+- Data & Analytics: SQL, Power BI, Tableau, Excel, Data Visualization
+
+Note: Replace /public/resume-placeholder.txt with your actual PDF resume
+and update `identity.resumeUrl` & `contact.socialLinks` in src/config/portfolioConfig.ts.
