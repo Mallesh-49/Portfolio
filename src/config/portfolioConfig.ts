@@ -59,8 +59,8 @@ export interface PortfolioConfig {
     location: string;
     experienceLevel: string;
     portfolioType: string;
-    availabilityNote: string;
     resumeUrl: string;
+    availabilityNote: string;
   };
   navigation: NavItem[];
   hero: {
@@ -77,10 +77,7 @@ export interface PortfolioConfig {
     careerInterests: string;
     learningJourney: string;
     philosophy: string;
-    focusPillars: Array<{
-      title: string;
-      detail: string;
-    }>;
+    focusPillars: Array<{ title: string; detail: string }>;
   };
   skills: {
     eyebrow: string;
@@ -109,363 +106,303 @@ export interface PortfolioConfig {
   };
 }
 
-/**
- * Centralized Portfolio Configuration
- * Replace any placeholder identity, skills, projects, timeline entries,
- * or links here without modifying the 3D world or UI components.
- */
 export const portfolioConfig: PortfolioConfig = {
   identity: {
     name: 'TANDRA MALLESWARA RAO',
     greeting: "Hi, I'm TANDRA MALLESWARA RAO.",
     role: 'ASPIRING SOFTWARE DEVELOPER',
-    heroRoleLine: 'ASPIRING SOFTWARE DEVELOPER.',
-    tagline: 'Backend Engineer building fast, reliable APIs and scalable systems that power great products.',
+    heroRoleLine: 'Backend & Full-Stack Software Engineer (Java, Spring Boot, Python).',
+    tagline:
+      'Backend Engineer building fast, reliable APIs and scalable systems that power great products.',
     location: 'Srikakulam, Andhra Pradesh',
-    experienceLevel: 'Student / Early Career',
-    portfolioType: 'Personal Developer & Software Engineer Portfolio',
-    availabilityNote: 'Placeholder Identity — Ready for Personalization',
+    experienceLevel: 'Final-Year CS Undergraduate (8.7 CGPA)',
+    portfolioType: 'Backend, Full-Stack & Data Systems Portfolio',
     resumeUrl: '/resume-placeholder.txt',
+    availabilityNote: 'Open to Software Engineering & Backend Developer roles',
   },
   navigation: [
     {
       id: 'home',
       label: 'Home',
-      cameraPreset: {
-        position: [0, 5.2, 18.5],
-        lookAt: [0, 2.2, -4],
-      },
+      cameraPreset: { position: [0, 5.2, 18.5], lookAt: [0, 2.2, -2] },
     },
     {
       id: 'about',
       label: 'About',
-      cameraPreset: {
-        position: [-7.5, 4.4, 11.5],
-        lookAt: [1.5, 2.0, -2.5],
-      },
+      cameraPreset: { position: [-9.5, 6.4, 13.5], lookAt: [-2.5, 2.4, -3] },
     },
     {
       id: 'skills',
       label: 'Skills',
-      cameraPreset: {
-        position: [7.8, 5.6, 10.2],
-        lookAt: [-1.0, 2.8, -3.0],
-      },
+      cameraPreset: { position: [9.5, 6.8, 12.2], lookAt: [2.5, 2.6, -4] },
     },
     {
       id: 'projects',
       label: 'Projects',
-      cameraPreset: {
-        position: [-3.5, 6.8, 6.5],
-        lookAt: [0.5, 2.4, -7.5],
-      },
+      cameraPreset: { position: [5.5, 8.2, 7.5], lookAt: [0, 2.5, -7] },
     },
     {
       id: 'journey',
       label: 'Journey',
-      cameraPreset: {
-        position: [5.5, 7.6, 3.8],
-        lookAt: [-2.0, 2.0, -9.0],
-      },
+      cameraPreset: { position: [-7.2, 7.4, 6.2], lookAt: [-1, 2.6, -8] },
     },
     {
       id: 'contact',
       label: 'Contact',
-      cameraPreset: {
-        position: [0, 9.2, 1.5],
-        lookAt: [0, 3.6, -14.0],
-      },
+      cameraPreset: { position: [0, 9.6, 15.8], lookAt: [0, 2.8, -5] },
     },
   ],
   hero: {
     primaryCta: 'Explore My World',
-    secondaryCta: 'View My Projects',
+    secondaryCta: 'View Projects',
     resumeCta: 'Download Resume',
-    scrollHint: 'Scroll or move pointer to explore the 3D horizon',
+    scrollHint: 'Drag or scroll to ride through my portfolio',
   },
   about: {
-    eyebrow: '01 / ABOUT ME',
-    headline: 'Bridging structured problem-solving with expressive digital worlds.',
+    eyebrow: 'About Me',
+    headline: 'Engineering scalable backends, AI-powered apps, and clean data pipelines.',
     introduction:
-      'I am Alex Morgan, a student and early-career technologist based in India exploring the intersection of software engineering, data analysis, and interactive 3D web experiences.',
+      'I am a final-year Computer Science undergraduate (8.7 CGPA) at RGUKT Ongole with internship experience engineering data pipelines at Vodafone Idea Foundation (VOIS).',
     educationSummary:
-      'Placeholder Academic Profile: Currently pursuing undergraduate studies in Computer Science & Engineering, building strong foundations in algorithms, databases, and statistical reasoning.',
+      'Pursuing B.Tech in Computer Science and Engineering at Rajiv Gandhi University of Knowledge Technologies, Ongole (2023 – 2027).',
     careerInterests:
-      'Drawn to roles where analytical thinking meets visual craft — from software development and full-stack engineering to business intelligence and interactive data storytelling.',
+      'Backend Engineering, Distributed Systems, REST APIs, AI-integrated Full-Stack Development, and Data Engineering.',
     learningJourney:
-      'My learning path began with core programming in C++, Java, and Python, expanded into relational databases and BI tools like SQL, Power BI, Tableau, and Excel, and now extends into React and WebGL.',
+      'Solved 1,000+ LeetCode problems (Top 11% globally) and built production-style applications with Java, Spring Boot, Python, React, MySQL, and PostgreSQL.',
     philosophy:
-      'Good software should feel effortless to navigate, communicate complex ideas clearly, and turn curiosity into something people genuinely enjoy experiencing.',
+      'Write clean, modular code, optimize for reliability and speed, and turn complex problems into intuitive products.',
     focusPillars: [
       {
-        title: 'Engineering Foundations',
-        detail: 'Clean code, modular architecture, and algorithmic problem solving across Python, C++, and Java.',
+        title: 'Backend & APIs',
+        detail: 'Designing scalable REST APIs and data pipelines with Java, Spring Boot, and Python.',
       },
       {
-        title: 'Analytical Thinking',
-        detail: 'Transforming raw datasets into structured queries, dashboards, and clear visual narratives.',
+        title: 'AI-Powered Full-Stack',
+        detail: 'Integrating Gemini AI with React, MySQL, and PostgreSQL for real-time user value.',
       },
       {
-        title: 'Creative Web Craft',
-        detail: 'Combining React, TypeScript, and Three.js to craft atmospheric, responsive interfaces.',
+        title: 'Problem Solving',
+        detail: '1,000+ LeetCode problems solved (Top 11% globally) & 11th in Namaste SQL Hackathon.',
       },
     ],
   },
   skills: {
-    eyebrow: '02 / SKILLS & TECHNOLOGIES',
-    headline: 'An interactive constellation of engineering and analytics tools.',
+    eyebrow: 'Skills & Technologies',
+    headline: 'Core Languages, Frameworks & Tools',
     description:
-      'Select any node in the skill matrix to inspect how each technology supports software building, data modeling, or visual storytelling.',
+      'Technologies I use to build fast APIs, full-stack web applications, and automated data pipelines.',
     items: [
+      {
+        id: 'java',
+        name: 'Java',
+        category: 'Programming',
+        summary: 'Object-oriented backend development, REST services, and algorithmic problem solving.',
+        orbitRadius: 4.2,
+        color: '#a78bfa',
+        tools: ['Spring Boot', 'REST APIs', 'OOP'],
+      },
+      {
+        id: 'spring-boot',
+        name: 'Spring Boot',
+        category: 'Frontend & Web',
+        summary: 'Scalable microservices, secure REST APIs, and database integration.',
+        orbitRadius: 4.6,
+        color: '#34d399',
+        tools: ['Spring Web', 'JPA', 'REST'],
+      },
       {
         id: 'python',
         name: 'Python',
         category: 'Programming',
-        summary: 'Scripting, data wrangling, automation workflows, and exploratory analysis.',
-        orbitRadius: 1,
-        color: '#8b5cf6',
-        tools: ['Data Cleaning', 'Automation Scripts', 'Analytical Notebooks'],
+        summary: 'Automated data pipelines, modular scripting, Flask, and Django backends.',
+        orbitRadius: 4.8,
+        color: '#818cf8',
+        tools: ['Flask', 'Django', 'Automation'],
       },
       {
         id: 'cpp',
         name: 'C++',
         category: 'Programming',
-        summary: 'Core data structures, algorithms, memory awareness, and problem solving.',
-        orbitRadius: 2,
-        color: '#6366f1',
-        tools: ['DSA', 'Object-Oriented Design', 'Performance Logic'],
+        summary: 'Competitive programming, data structures, and high-performance algorithms.',
+        orbitRadius: 5.0,
+        color: '#c084fc',
+        tools: ['STL', 'Algorithms', 'DSA'],
       },
       {
         id: 'sql',
         name: 'SQL',
         category: 'Data & Analytics',
-        summary: 'Relational querying, joins, aggregations, CTEs, and structured schema design.',
-        orbitRadius: 3,
+        summary: 'Complex querying, data modeling, and query optimization across MySQL & PostgreSQL.',
+        orbitRadius: 5.2,
         color: '#38bdf8',
-        tools: ['Joins & Window Functions', 'Schema Design', 'Query Optimization'],
-      },
-      {
-        id: 'power-bi',
-        name: 'Power BI',
-        category: 'Data & Analytics',
-        summary: 'Interactive KPI dashboards, data modeling, and executive-ready reporting views.',
-        orbitRadius: 4,
-        color: '#a855f7',
-        tools: ['DAX Measures', 'Interactive Slicers', 'Report Modeling'],
-      },
-      {
-        id: 'tableau',
-        name: 'Tableau',
-        category: 'Data & Analytics',
-        summary: 'Visual exploration, storyboards, and multi-dimensional trend comparisons.',
-        orbitRadius: 5,
-        color: '#818cf8',
-        tools: ['Calculated Fields', 'Visual Storyboards', 'Trend Analysis'],
-      },
-      {
-        id: 'excel',
-        name: 'Excel',
-        category: 'Data & Analytics',
-        summary: 'Structured spreadsheet modeling, pivot tables, lookups, and rapid validation.',
-        orbitRadius: 6,
-        color: '#22d3ee',
-        tools: ['Pivot Tables', 'Lookup Formulas', 'Data Validation'],
+        tools: ['MySQL', 'PostgreSQL', 'Optimization'],
       },
       {
         id: 'react',
         name: 'React',
         category: 'Frontend & Web',
-        summary: 'Component-driven interfaces, state orchestration, and interactive web applications.',
-        orbitRadius: 7,
-        color: '#c084fc',
-        tools: ['TypeScript', 'Hooks & State', 'Responsive UI'],
-      },
-      {
-        id: 'java',
-        name: 'Java',
-        category: 'Programming',
-        summary: 'Object-oriented systems, modular backend logic, and typed application structure.',
-        orbitRadius: 8,
-        color: '#7c3aed',
-        tools: ['OOP Architecture', 'Collections', 'Structured APIs'],
-      },
-      {
-        id: 'data-viz',
-        name: 'Data Visualization',
-        category: 'Data & Analytics',
-        summary: 'Turning multi-variable datasets into legible charts, spatial metaphors, and insights.',
-        orbitRadius: 9,
+        summary: 'Responsive, interactive user interfaces connected to real-time backend APIs.',
+        orbitRadius: 5.4,
         color: '#60a5fa',
-        tools: ['Visual Hierarchy', 'Chart Selection', 'Insight Framing'],
+        tools: ['React.js', 'JavaScript', 'HTML/CSS'],
+      },
+      {
+        id: 'docker',
+        name: 'Docker & Git',
+        category: 'Frontend & Web',
+        summary: 'Containerized deployments and clean version-controlled workflows.',
+        orbitRadius: 5.6,
+        color: '#f472b6',
+        tools: ['Docker', 'Git', 'CI/CD'],
+      },
+      {
+        id: 'databases',
+        name: 'MongoDB & Redis',
+        category: 'Data & Analytics',
+        summary: 'NoSQL document storage and high-speed in-memory caching.',
+        orbitRadius: 5.8,
+        color: '#fbbf24',
+        tools: ['MongoDB', 'Redis', 'MySQL'],
       },
     ],
   },
   projects: {
-    eyebrow: '03 / PROJECTS SHOWCASE',
-    headline: 'Placeholder concepts awaiting your real builds and case studies.',
+    eyebrow: 'Projects Showcase',
+    headline: 'Selected Engineering Projects',
     description:
-      'Each slot below demonstrates the interactive showcase layout with placeholder entries that can be swapped directly inside the central config.',
+      'Full-stack and AI-powered applications built with Java, Spring Boot, React, and relational databases.',
     items: [
       {
-        id: 'project-placeholder-1',
-        title: 'Placeholder Project 01 — Interactive Analytics Workspace',
-        subtitle: 'Data Visualization & BI Concept',
+        id: 'fairsplit',
+        title: 'FairSplit — AI Smart Pantry',
+        subtitle: 'Java · Spring Boot · React.js · MySQL · Gemini AI',
         description:
-          'A placeholder showcase entry illustrating how a data-driven dashboard project with filtering, metric breakdowns, and visual storytelling will appear here.',
-        technologies: ['Python', 'SQL', 'Power BI', 'Excel'],
+          'Full-stack household food management platform tracking 100+ grocery items with <2s Gemini AI recipe recommendations, reducing food waste by up to 30%.',
+        technologies: ['Java', 'Spring Boot', 'React.js', 'MySQL', 'Gemini AI'],
         features: [
-          'Centralized KPI summary and multi-filter exploration layout',
-          'Structured data cleaning pipeline before visual aggregation',
-          'Clean executive narrative connecting raw tables to insights',
+          'Tracks 100+ grocery items and real-time expiration dates',
+          'Gemini AI recipe recommendations in under 2 seconds',
+          'Scalable Spring Boot REST APIs & responsive React UI',
         ],
-        githubUrl: 'https://github.com/placeholder-alex-morgan',
-        liveUrl: '#projects',
+        githubUrl: 'https://github.com/Mallesh-49/FairSplit',
+        liveUrl: 'https://github.com/Mallesh-49/FairSplit',
         accentColor: '#8b5cf6',
         previewTheme: 'analytics',
       },
       {
-        id: 'project-placeholder-2',
-        title: 'Placeholder Project 02 — Atmospheric 3D Web Explorer',
-        subtitle: 'Creative Frontend & WebGL Concept',
+        id: 'shelfsense-ai',
+        title: 'ShelfSense AI — Expense Sharing',
+        subtitle: 'Java · Spring Boot · React.js · PostgreSQL · Gemini AI',
         description:
-          'A placeholder project demonstrating an interactive React and Three.js spatial interface with smooth camera transitions and responsive UI overlays.',
-        technologies: ['React', 'TypeScript', 'Three.js', 'GSAP'],
+          'Group expense-sharing platform with expense splitting, settlements, and a Gemini AI chatbot that cuts manual reconciliation time by 40%.',
+        technologies: ['Java', 'Spring Boot', 'React.js', 'PostgreSQL', 'Gemini AI'],
         features: [
-          'Scroll-synchronized 3D camera waypoints and subtle parallax',
-          'Modular scene architecture separated from presentation UI',
-          'Graceful fallback and performance tuning for mobile screens',
+          'Group creation, expense splitting, balances, and settlements',
+          'Gemini AI chatbot for spending insights and summaries',
+          'Secure Spring Boot REST APIs with real-time updates',
         ],
-        githubUrl: 'https://github.com/placeholder-alex-morgan',
-        liveUrl: '#projects',
+        githubUrl: 'https://github.com/Mallesh-49/ShelfSense-AI',
+        liveUrl: 'https://github.com/Mallesh-49/ShelfSense-AI',
         accentColor: '#38bdf8',
-        previewTheme: 'webgl',
+        previewTheme: 'dashboard',
       },
       {
-        id: 'project-placeholder-3',
-        title: 'Placeholder Project 03 — Relational Query & Reporting Hub',
-        subtitle: 'Software & Database Concept',
+        id: 'online-price-tracker',
+        title: 'Online Price Tracker',
+        subtitle: 'Java · MySQL · HTML · CSS · JavaScript',
         description:
-          'A placeholder engineering project highlighting structured backend data modeling paired with clear reporting views in Tableau and SQL.',
-        technologies: ['Java', 'SQL', 'Tableau', 'Data Visualization'],
+          'Price comparison web app across e-commerce platforms featuring spelling-corrected search that reduced product lookup time by 35%.',
+        technologies: ['Java', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
         features: [
-          'Normalized schema design for reliable analytical queries',
-          'Reusable query templates for recurring exploratory reports',
-          'Interactive visual breakdowns designed for clarity',
+          'Cross-platform product price tracking and comparison',
+          'Product search with spelling correction (35% faster lookup)',
+          'User authentication, wishlists, and MySQL persistence',
         ],
-        githubUrl: 'https://github.com/placeholder-alex-morgan',
-        liveUrl: '#projects',
+        githubUrl: 'https://github.com/Mallesh-49/Online-Price-Tracker',
+        liveUrl: 'https://github.com/Mallesh-49/Online-Price-Tracker',
         accentColor: '#c084fc',
         previewTheme: 'pipeline',
-      },
-      {
-        id: 'project-placeholder-4',
-        title: 'Placeholder Project 04 — Algorithmic Utility & Insights Suite',
-        subtitle: 'Core Programming Concept',
-        description:
-          'A placeholder entry ready to hold your C++, Python, or full-stack software project along with architecture notes and live repository links.',
-        technologies: ['C++', 'Python', 'React', 'SQL'],
-        features: [
-          'Modular utility structure focused on predictable performance',
-          'Clean separation between processing logic and presentation',
-          'Ready to customize with your real repository and screenshots',
-        ],
-        githubUrl: 'https://github.com/placeholder-alex-morgan',
-        liveUrl: '#projects',
-        accentColor: '#6366f1',
-        previewTheme: 'dashboard',
       },
     ],
   },
   journey: {
-    eyebrow: '04 / EXPERIENCE & EDUCATION',
-    headline: 'A living timeline ready for your milestones.',
+    eyebrow: 'Journey & Milestones',
+    headline: 'Experience, Education & Achievements',
     description:
-      'Placeholder checkpoints across academics, internships, certifications, and key learning moments—structured so your real journey drops straight in.',
+      'My path through computer science, backend engineering internships, and competitive coding.',
     items: [
       {
-        id: 'edu-placeholder',
-        category: 'Education',
-        period: 'Placeholder Period — Undergraduate',
-        title: 'Bachelor Degree in Computer Science / Engineering (Placeholder)',
-        organization: 'University / Institute Name (Placeholder, India)',
-        description:
-          'Placeholder entry for your degree, relevant coursework in data structures, database management systems, and software engineering.',
-        highlights: [
-          'Coursework focus: Algorithms, DBMS, Operating Systems, Statistics',
-          'Replace with your actual institution, degree title, and dates',
-        ],
-      },
-      {
-        id: 'intern-placeholder',
+        id: 'vois-internship',
         category: 'Internship',
-        period: 'Placeholder Period — Early Career',
-        title: 'Software / Data Analytics Intern (Placeholder)',
-        organization: 'Organization Name (Placeholder)',
+        period: 'Sep 2025 – Oct 2025',
+        title: 'Software Engineering Intern — Data & Backend Systems',
+        organization: 'Vodafone Idea Foundation (VOIS)',
         description:
-          'Placeholder slot reserved for an internship, academic practicum, or collaborative team project once you share your real details.',
+          'Engineered backend data pipelines and modular Python automation scripts for downstream analytics.',
         highlights: [
-          'Ready for your actual role responsibilities and tools used',
-          'No fabricated metrics or invented achievements included',
+          'Cleaned, validated, and transformed raw datasets',
+          'Automated repetitive analytical workflows with reusable Python scripts',
         ],
       },
       {
-        id: 'cert-placeholder',
-        category: 'Certification',
-        period: 'Placeholder Period — Continuous Learning',
-        title: 'Technical Certifications & Workshops (Placeholder)',
-        organization: 'Learning Platform / Institution (Placeholder)',
-        description:
-          'Placeholder slot for verified certifications in SQL, Python, Power BI, Tableau, or software development.',
-        highlights: [
-          'Replace with your verified certificate titles and issuers',
-          'Supports optional credential verification links later',
-        ],
+        id: 'rgukt-btech',
+        category: 'Education',
+        period: '2023 – 2027',
+        title: 'B.Tech in Computer Science and Engineering',
+        organization: 'Rajiv Gandhi University of Knowledge Technologies, Ongole',
+        description: 'Final-year CS undergraduate maintaining an 8.7 / 10 CGPA.',
+        highlights: ['CGPA: 8.7/10', 'Ongole, Andhra Pradesh'],
       },
       {
-        id: 'milestone-placeholder',
+        id: 'leetcode-top11',
         category: 'Milestone',
-        period: 'Placeholder Period — Portfolio Launch',
-        title: 'Building Meaningful Digital Experiences (Placeholder)',
-        organization: 'Independent Exploration — India',
+        period: 'Competitive Coding',
+        title: 'Top 11% Globally on LeetCode (1,000+ Problems)',
+        organization: 'LeetCode Weekly Contest 508',
         description:
-          'Ongoing personal learning milestone combining core software engineering principles with interactive WebGL and analytical storytelling.',
-        highlights: [
-          'Personalization ready: swap in hackathons, open-source, or major projects',
-          'Designed to scale cleanly as your career progresses',
-        ],
+          'Achieved rank 1,264 out of 35,000+ participants in Weekly Contest 508.',
+        highlights: ['1,000+ problems solved', 'Rank 1,264 / 35,000+'],
+      },
+      {
+        id: 'namaste-sql',
+        category: 'Milestone',
+        period: '2025',
+        title: '11th Rank — Namaste SQL Hackathon',
+        organization: 'Namaste SQL',
+        description:
+          'Demonstrated analytical, data modeling, and query optimization skills with 100+ SQL problems solved.',
+        highlights: ['11th Rank', '100+ SQL problems solved'],
+      },
+      {
+        id: 'certs',
+        category: 'Certification',
+        period: 'Certifications',
+        title: 'Spring Boot (Scaler) & Data Analysis Bootcamp (Krish Naik)',
+        organization: 'Scaler & Krish Naik',
+        description:
+          'Hands-on training in Java/Spring Boot backend development, SQL business analytics, and dashboards.',
+        highlights: ['Spring Boot Certification', 'Data Analysis Bootcamp'],
       },
     ],
   },
   contact: {
-    eyebrow: '05 / CONTACT',
-    headline: "Let's build something thoughtful together.",
+    eyebrow: 'Contact',
+    headline: "Let's Build Something Great",
     description:
-      'All contact channels and links are centralized in configuration. Send a message below or connect through your preferred platform.',
-    emailAddress: 'alex.morgan.placeholder@example.com',
+      'Open to Software Engineering, Backend, and Full-Stack opportunities. Reach out via email or connect below.',
+    emailAddress: 'tandramalleswararao49@gmail.com',
     socialLinks: [
-      {
-        id: 'email',
-        label: 'Email',
-        value: 'alex.morgan.placeholder@example.com',
-        href: 'mailto:alex.morgan.placeholder@example.com',
-      },
       {
         id: 'linkedin',
         label: 'LinkedIn',
-        value: 'linkedin.com/in/alex-morgan-placeholder',
-        href: 'https://www.linkedin.com',
+        value: 'linkedin.com/in/malleswara-rao-tandra-511416331',
+        href: 'https://linkedin.com/in/malleswara-rao-tandra-511416331',
       },
       {
         id: 'github',
         label: 'GitHub',
-        value: 'github.com/alex-morgan-placeholder',
-        href: 'https://github.com',
-      },
-      {
-        id: 'resume',
-        label: 'Resume',
-        value: 'Download Placeholder Resume',
-        href: '/resume-placeholder.txt',
+        value: 'github.com/Mallesh-49',
+        href: 'https://github.com/Mallesh-49',
       },
     ],
   },
